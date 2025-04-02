@@ -22,6 +22,11 @@
 * 宴会会場7つ埋まったら宴会受付終了
 * 予約のメール送信
 * 保管する見積のテキストデータは、後でシステムに読込んで、再利用できるようにjsonデータで保存してほしい。（日付、人数、氏名、宴会コースなどを記入）
+* メールで送った内容をjsonに変換してテキストデータで保管する
 
 ## 画面設計
 ![IMG_1681](https://github.com/user-attachments/assets/8fd6f5ef-f474-4f0e-8824-e3d4c055fd3b)
+
+## WBS
+![image](https://github.com/user-attachments/assets/1497b5d8-5474-4ef0-aabd-72d87db2bd15)
+
