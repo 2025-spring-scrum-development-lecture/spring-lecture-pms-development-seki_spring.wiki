@@ -30,3 +30,4 @@
 -  リセット機能:reset_input_contains
 -  jsonファイルでの保管機能:json_storage
 -  見積料金計算機能:estimate_calculation
+-  部屋数が満室かどうか判断する機能:full_judge
