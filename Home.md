@@ -28,5 +28,5 @@
 ![IMG_1681](https://github.com/user-attachments/assets/8fd6f5ef-f474-4f0e-8824-e3d4c055fd3b)
 
 ## WBS
-![image](https://github.com/user-attachments/assets/1497b5d8-5474-4ef0-aabd-72d87db2bd15)
+![image](https://github.com/user-attachments/assets/0be06c7f-dcf4-44b7-8f0a-29d04cbb4cbc)
 
