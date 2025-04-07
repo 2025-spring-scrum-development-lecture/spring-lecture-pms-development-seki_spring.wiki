@@ -6,19 +6,19 @@
 -  チェックイン:check_in
 -  チェックアウト:check_out
 -  部屋の名前:room_name
--  見返の間:hi_mikaeri
--  茶臼の間:hi_tyausu
--  七時雨の間:hi_shithisigure
--  源太の間:hi_genta
--  黒倉の間:hi_kuroiwa
--  岩手山側　露天風呂付和室（本館）:hon_roten
--  檜の内風呂和洋室（本館）:hon_hinoki
--  岩手山側和室（本館）:hon_iwatesan_washitu
--  和室（本館）:hon_washitu
--  和室28畳（西館）:ni_washitu28
--  和室10畳（西館）:ni_washitu10
--  洋室10畳（西館）:ni_youshitu10
--  和洋室7.5畳（西館）:ni_youshitu75
+-  見返の間
+-  茶臼の間
+-  七時雨の間
+-  源太の間
+-  黒倉の間
+-  岩手山側　露天風呂付和室（本館）
+-  檜の内風呂和洋室（本館）
+-  岩手山側和室（本館）
+-  和室（本館）
+-  和室28畳（西館）
+-  和室10畳（西館）
+-  洋室10畳（西館）
+-  和洋室7.5畳（西館）
 -  宴会会場の数:num_banquet
 -  備考:remarks
 -  見積料金:fee
