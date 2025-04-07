@@ -1,5 +1,7 @@
 #  変数名
 -  お客様の名前:name
+-　姓：last_name
+-　名：first_name
 -  お客様のメールアドレス:email
 -  宴会の有無:banquet
 -  ご利用人数:people
