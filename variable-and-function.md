@@ -25,12 +25,15 @@
 -  備考:remarks
 -  見積料金:fee
 
+#  配列名
+-  部屋の空数確認の配列名（宴会なしですべて選択できるとき）:room_availability_all
+* 部屋の空数確認の配列名（宴会ありで選択できる部屋）:room_availability_banquet
+
 #  関数名
--  宴会の有無の選択で部屋を非選択にできる関数:hide_room
--  メール通知システム:email_notification_system
--  予約確定処理を実装:reservation_confirmed
+-  宴会の有無の選択で部屋を非選択にできる関数:update_room_options
 -  リセット機能:reset_input_contains
--  jsonファイルでの保管機能:json_storage
+-  メール通知システム:email_notification_system
+-  見積計算の呼び出し先の関数:calculate_fee
 -  見積料金計算機能:estimate_calculation
--  部屋選択する際の計算機能（↑で呼び出す）:room_calculation
--  部屋数が満室かどうか判断する機能:full_judge
+*  空室やjson、メール処理の関数を呼び出し先関数:process_reservation
+-  jsonファイルでの保管機能:json_storage
